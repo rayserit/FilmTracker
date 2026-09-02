@@ -26,6 +26,7 @@
 
     html {
       scroll-behavior: smooth;
+      scrollbar-gutter: stable;
     }
 
     /* Rendi la barra di scorrimento più sottile e moderna (stile app) */
