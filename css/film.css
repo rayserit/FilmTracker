@@ -3915,6 +3915,7 @@
       opacity: 0.15;
       border-radius: 50%;
       animation: float 20s infinite alternate ease-in-out;
+      will-change: transform;
     }
 
     .glow-2 {
@@ -3928,15 +3929,16 @@
       opacity: 0.12;
       border-radius: 50%;
       animation: float 25s infinite alternate-reverse ease-in-out;
+      will-change: transform;
     }
 
     @keyframes float {
       0% {
-        transform: translate(0, 0) scale(1);
+        transform: translate(0, 0);
       }
 
       100% {
-        transform: translate(5%, 10%) scale(1.1);
+        transform: translate(5%, 10%);
       }
     }
 
