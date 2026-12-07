@@ -3966,7 +3966,7 @@
       border-color: var(--glass-border) !important;
     }
 
-    /* 4. Effetto Vetro su TUTTE le Card e Modali */
+    /* 4. Effetto Vetro su Card e Modali (escluso .media-card per evitare flickering WebRender su Firefox) */
     .modal-content,
     .media-card,
     .stat-item,
@@ -3975,12 +3975,20 @@
     .digital-item,
     .chart-detail-item {
       background: var(--glass-bg) !important;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--glass-border) !important;
       box-shadow: var(--glass-shadow);
       transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
         border-color 0.3s, box-shadow 0.3s, background 0.3s !important;
+    }
+
+    .modal-content,
+    .stat-item,
+    .settings-card,
+    .management-card,
+    .digital-item,
+    .chart-detail-item {
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
     }
 
     #chartDetailsList {
